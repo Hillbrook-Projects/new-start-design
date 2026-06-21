@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>New Start — Wireframe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body class="wf-page">
+
+<header class="nav">
+  <div class="shell nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">N</span>
+      <span>New Start <span style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-mute); margin-left: 8px;">Wireframe</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Web template</a>
+      <a href="wireframe.html" style="color: var(--ink); border-bottom-color: var(--ink);">Wireframe</a>
+      <a href="mobile.html">Phone app</a>
+    </div>
+    <div class="nav-cta">
+      <span class="eyebrow">Annotated · low-fidelity</span>
+    </div>
+  </div>
+</header>
+
+<main class="shell" style="padding-top: var(--r-7); padding-bottom: var(--r-9);">
+
+  <!-- TITLE -->
+  <div class="section-head" style="max-width: 880px;">
+    <span class="eyebrow">Wireframe · all screens</span>
+    <h1 class="display-l">Information architecture, screen-by-screen.</h1>
+    <p class="lede mt-3">
+      Structural layout, content priorities, and the determinism contract for AI agents.
+      Each block carries a <code style="font-family: var(--font-mono); background: var(--cream); padding: 2px 6px; border-radius: 3px;">data-component</code>
+      identifier so a downstream agent can read the page without scraping.
+    </p>
+  </div>
+
+  <!-- INFORMATION ARCHITECTURE -->
+  <div class="wf-frame">
+    <span class="wf-label">IA · sitemap</span>
+    <h2 class="display-s mb-3">Top-level architecture</h2>
+    <div class="wf-flow">
+      <span>Sign in</span>
+      <span class="arr">›</span>
+      <span>Dashboard</span>
+      <span class="arr">›</span>
+      <span>Thread</span>
+      <span class="arr">›</span>
+      <span>Mediator intervention</span>
+      <span class="arr">›</span>
+      <span>Resolution</span>
+      <span class="arr">›</span>
+      <span>Summary stored</span>
+    </div>
+    <div class="wf-grid wf-grid-4 mt-3">
+      <div class="wf-box">Threads</div>
+      <div class="wf-box">Calendar</div>
+      <div class="wf-box">Summaries</div>
+      <div class="wf-box">Checklists</div>
+      <div class="wf-box">Healing</div>
+      <div class="wf-box">Kids' Q&amp;A</div>
+      <div class="wf-box">Daily mantra</div>
+      <div class="wf-box">Settings</div>
+    </div>
+    <div class="wf-annotation">
+      <strong>AI-determinism · route contract</strong>
+      Every route maps to a stable URL <code>/threads/:id</code>, <code>/calendar/:term</code>, <code>/summaries/:id</code>.
+      No query-string state for primary nav. Agents can construct URLs from intent.
+    </div>
+  </div>
+
+  <!-- SCREEN 1 — DASHBOARD / THREAD -->
+  <div class="wf-frame">
+    <span class="wf-label">Screen 01 · Dashboard / active thread</span>
+    <div class="wf-grid wf-grid-12">
+      <div class="wf-box solid wf-span-12" style="min-height: 48px;">
+        Top nav · brand · primary nav · sign-in · primary CTA
+      </div>
+
+      <div class="wf-box wf-span-2" style="min-height: 480px; align-items: stretch; flex-direction: column; justify-content: flex-start; padding: var(--r-3);">
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 8px;">Sidebar</div>
+        <div class="wf-box" style="min-height: 32px; margin-bottom: 4px;">Threads · 2</div>
+        <div class="wf-box" style="min-height: 32px; margin-bottom: 4px;">Calendar</div>
+        <div class="wf-box" style="min-height: 32px; margin-bottom: 4px;">Summaries</div>
+        <div class="wf-box" style="min-height: 32px; margin-bottom: 4px;">Checklists</div>
+        <div class="wf-box" style="min-height: 32px; margin-bottom: 4px;">Healing</div>
+        <div class="wf-box" style="min-height: 32px;">Kids' Q&amp;A · 1</div>
+      </div>
+
+      <div class="wf-box wf-span-7" style="min-height: 480px; align-items: stretch; flex-direction: column; justify-content: flex-start; padding: var(--r-3);">
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 8px;">Thread main</div>
+        <div class="wf-box" style="margin-bottom: 6px;">Thread header · title · meta · actions</div>
+        <div class="wf-box" style="background: var(--white); border-style: solid; border-color: var(--line-strong); min-height: 60px;">Message · Jamie</div>
+        <div class="wf-box" style="background: var(--sage-soft); border-style: solid; border-color: var(--sage); min-height: 60px; margin-top: 6px;">Message · Sam</div>
+        <div class="wf-box accent" style="margin-top: 6px; min-height: 80px;">
+          Mediator intervention · reason flag · suggestion · accept / dismiss chips
+        </div>
+        <div class="wf-box" style="background: var(--white); border-style: solid; border-color: var(--line-strong); min-height: 60px; margin-top: 6px;">Message · Jamie</div>
+        <div class="wf-box" style="margin-top: auto; min-height: 50px;">Composer · tone-check · send</div>
+      </div>
+
+      <div class="wf-box wf-span-3" style="min-height: 480px; align-items: stretch; flex-direction: column; justify-content: flex-start; padding: var(--r-3);">
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 8px;">Right rail · AI</div>
+        <div class="wf-box" style="min-height: 120px;">Live thread summary · status · tone trend</div>
+        <div class="wf-box" style="min-height: 100px; margin-top: 6px;">Month-with-co-parent stats</div>
+        <div class="wf-box" style="min-height: 80px; margin-top: 6px;">Export to court PDF</div>
+      </div>
+    </div>
+
+    <div class="wf-annotation">
+      <strong>Mediator intervention · component contract</strong>
+      <code>data-mediator-event="intervention"</code> + <code>data-reason="{tone-drift|new-information|deadlock|off-topic|threat}"</code>.
+      Agents (or QA harnesses) can assert on intervention reasons without reading natural language.
+    </div>
+    <div class="wf-annotation">
+      <strong>Right-rail summary · always live</strong>
+      Updates per message. Summary block is the persistent artefact — if the thread closes, this is what gets archived. No separate "write summary" step.
+    </div>
+  </div>
+
+  <!-- SCREEN 2 — CALENDAR -->
+  <div class="wf-frame">
+    <span class="wf-label">Screen 02 · Shared calendar</span>
+    <div class="wf-grid wf-grid-12">
+      <div class="wf-box solid wf-span-12" style="min-height: 40px;">Top nav</div>
+
+      <div class="wf-box wf-span-12" style="min-height: 50px;">Toolbar · month switcher · sync sources · request swap</div>
+
+      <div class="wf-grid wf-grid-7 wf-span-12" style="gap: 4px;">
+        <div class="wf-box" style="min-height: 30px; font-size: 10px;">Mon</div>
+        <div class="wf-box" style="min-height: 30px; font-size: 10px;">Tue</div>
+        <div class="wf-box" style="min-height: 30px; font-size: 10px;">Wed</div>
+        <div class="wf-box" style="min-height: 30px; font-size: 10px;">Thu</div>
+        <div class="wf-box" style="min-height: 30px; font-size: 10px;">Fri</div>
+        <div class="wf-box" style="min-height: 30px; font-size: 10px;">Sat</div>
+        <div class="wf-box" style="min-height: 30px; font-size: 10px;">Sun</div>
+      </div>
+
+      <div class="wf-grid wf-grid-7 wf-span-12" style="gap: 4px;">
+        <div class="wf-box" style="min-height: 60px;">d</div>
+        <div class="wf-box accent" style="min-height: 60px;">school term start</div>
+        <div class="wf-box" style="min-height: 60px;">d</div>
+        <div class="wf-box" style="min-height: 60px;">d</div>
+        <div class="wf-box" style="min-height: 60px; background: var(--lilac-soft); border-color: var(--lilac);">Sam wknd</div>
+        <div class="wf-box" style="min-height: 60px; background: var(--lilac-soft); border-color: var(--lilac);">Sam wknd</div>
+        <div class="wf-box" style="min-height: 60px; background: var(--lilac-soft); border-color: var(--lilac);">Sam wknd</div>
+      </div>
+      <div class="wf-grid wf-grid-7 wf-span-12" style="gap: 4px;">
+        <div class="wf-box" style="min-height: 60px;">d</div>
+        <div class="wf-box accent" style="min-height: 60px;">Kyan haircut</div>
+        <div class="wf-box accent" style="min-height: 60px;">School photos</div>
+        <div class="wf-box" style="min-height: 60px;">d</div>
+        <div class="wf-box warn" style="min-height: 60px;">Jamie wknd</div>
+        <div class="wf-box warn" style="min-height: 60px;">Jamie wknd</div>
+        <div class="wf-box warn" style="min-height: 60px;">Jamie wknd</div>
+      </div>
+    </div>
+
+    <div class="wf-annotation">
+      <strong>Swap-request flow</strong>
+      Request → both parents notified → counter-offer or accept → mediator inserted only if no reply in 48h or if a counter-offer is rejected twice.
+    </div>
+    <div class="wf-annotation">
+      <strong>Newsletter sync · sources</strong>
+      Compass (Vic), Sentral (NSW), Skoolbag (national). Public holidays per state. Events are tagged <code>data-source</code> so users can see (and override) where each came from.
+    </div>
+  </div>
+
+  <!-- SCREEN 3 — AI SUMMARY -->
+  <div class="wf-frame">
+    <span class="wf-label">Screen 03 · AI summary (closed thread)</span>
+    <div class="wf-grid wf-grid-12">
+      <div class="wf-box solid wf-span-12" style="min-height: 40px;">Top nav · breadcrumb back to thread</div>
+
+      <div class="wf-box wf-span-8" style="min-height: 360px; flex-direction: column; align-items: stretch; padding: var(--r-3);">
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 8px;">Summary body</div>
+        <div class="wf-box" style="margin-bottom: 6px;">Thread title · topic · duration · message count</div>
+        <div class="wf-box" style="margin-bottom: 6px; min-height: 60px;">One-line resolution (plain English)</div>
+        <div class="wf-box" style="margin-bottom: 6px; min-height: 70px;">Issues raised · bulleted list</div>
+        <div class="wf-box" style="margin-bottom: 6px; min-height: 70px;">Final resolution · bulleted list</div>
+        <div class="wf-box" style="min-height: 70px;">Takeaways &amp; suggestions for next time</div>
+      </div>
+
+      <div class="wf-box wf-span-4" style="min-height: 360px; flex-direction: column; align-items: stretch; padding: var(--r-3);">
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 8px;">Metadata</div>
+        <div class="wf-box" style="min-height: 40px; margin-bottom: 4px;">Mediator: AI · Human</div>
+        <div class="wf-box" style="min-height: 40px; margin-bottom: 4px;">Interventions: 2</div>
+        <div class="wf-box" style="min-height: 40px; margin-bottom: 4px;">Final tone: Cooperative</div>
+        <div class="wf-box" style="min-height: 40px; margin-bottom: 4px;">Topic: scheduling</div>
+        <div class="wf-box solid" style="min-height: 48px; margin-top: auto;">Export PDF · Court format · Save</div>
+      </div>
+    </div>
+
+    <div class="wf-annotation">
+      <strong>Export formats</strong>
+      Three: <em>conversational</em> (for personal record), <em>structured</em> (JSON for mediator import), <em>court-ready</em> (PDF with chronology, redacted threats, statutory header).
+    </div>
+  </div>
+
+  <!-- SCREEN 4 — HEALING & DAILY INSPO -->
+  <div class="wf-frame">
+    <span class="wf-label">Screen 04 · Healing · daily mantra · wins · kids · checklists (bento)</span>
+    <div class="wf-grid wf-grid-12">
+      <div class="wf-box solid wf-span-12" style="min-height: 40px;">Top nav</div>
+
+      <div class="wf-box wf-span-4" style="min-height: 280px; flex-direction: column; align-items: stretch; padding: var(--r-3);">
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 8px;">Daily mantra</div>
+        <div class="wf-box" style="flex: 1;">Quote · author · day count</div>
+      </div>
+
+      <div class="wf-box wf-span-4" style="min-height: 280px; flex-direction: column; align-items: stretch; padding: var(--r-3);">
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 8px;">Wins</div>
+        <div class="wf-box" style="min-height: 40px; margin-bottom: 4px;">Win 1 · resolved haircut in 2 days</div>
+        <div class="wf-box" style="min-height: 40px; margin-bottom: 4px;">Win 2 · approved swap no back-and-forth</div>
+        <div class="wf-box" style="min-height: 40px;">Win 3 · used tone-check twice</div>
+      </div>
+
+      <div class="wf-box wf-span-4" style="min-height: 280px; flex-direction: column; align-items: stretch; padding: var(--r-3);">
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 8px;">Kids Q&amp;A</div>
+        <div class="wf-box" style="min-height: 60px; margin-bottom: 4px;">Kyan's question · Discuss in person</div>
+        <div class="wf-box" style="min-height: 60px;">Ari's question · Answer in app</div>
+      </div>
+
+      <div class="wf-box wf-span-6" style="min-height: 180px; flex-direction: column; align-items: stretch; padding: var(--r-3);">
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 8px;">Healing library</div>
+        <div class="wf-grid wf-grid-4">
+          <div class="wf-box" style="min-height: 60px;">Attachment</div>
+          <div class="wf-box" style="min-height: 60px;">Love languages</div>
+          <div class="wf-box" style="min-height: 60px;">Why-it-ended</div>
+          <div class="wf-box" style="min-height: 60px;">Grief stages</div>
+        </div>
+      </div>
+
+      <div class="wf-box wf-span-6" style="min-height: 180px; flex-direction: column; align-items: stretch; padding: var(--r-3);">
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 8px;">Two-home checklists</div>
+        <div class="wf-box" style="min-height: 40px; margin-bottom: 4px;">Uniforms · both houses</div>
+        <div class="wf-box" style="min-height: 40px; margin-bottom: 4px;">Medicare · photocopied · both houses</div>
+        <div class="wf-box" style="min-height: 40px;">Emergency contacts · update at school</div>
+      </div>
+    </div>
+
+    <div class="wf-annotation">
+      <strong>Privacy guardrails</strong>
+      Healing library, daily mantras, and personal wins are <em>visible only to the owning parent</em>. Never appears in summaries shared with the co-parent, mediator, or court export.
+    </div>
+  </div>
+
+  <!-- MEDIATOR DECISION TREE -->
+  <div class="wf-frame">
+    <span class="wf-label">Logic · when the mediator steps in</span>
+    <h2 class="display-s mb-3">Mediator decision flow</h2>
+    <div class="wf-flow">
+      <span>New message</span>
+      <span class="arr">›</span>
+      <span>Tone classifier</span>
+      <span class="arr">›</span>
+      <span>Topic-drift check</span>
+      <span class="arr">›</span>
+      <span>Deadlock check</span>
+      <span class="arr">›</span>
+      <span>Safety check</span>
+      <span class="arr">›</span>
+      <span>Intervene OR stay silent</span>
+    </div>
+    <div class="wf-grid wf-grid-3 mt-3">
+      <div class="wf-box accent" style="flex-direction: column; padding: 12px; min-height: 80px;">
+        <strong style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em;">TONE-DRIFT</strong>
+        <span style="font-size: 12px; margin-top: 4px;">Sentiment falls below threshold for 2+ msgs · suggests pause</span>
+      </div>
+      <div class="wf-box accent" style="flex-direction: column; padding: 12px; min-height: 80px;">
+        <strong style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em;">OFF-TOPIC</strong>
+        <span style="font-size: 12px; margin-top: 4px;">Topic vector shifts &gt; 0.4 from original · reframes</span>
+      </div>
+      <div class="wf-box accent" style="flex-direction: column; padding: 12px; min-height: 80px;">
+        <strong style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em;">DEADLOCK</strong>
+        <span style="font-size: 12px; margin-top: 4px;">Repeated counter-offers · proposes split-difference</span>
+      </div>
+      <div class="wf-box warn" style="flex-direction: column; padding: 12px; min-height: 80px;">
+        <strong style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em;">THREAT</strong>
+        <span style="font-size: 12px; margin-top: 4px;">Escalates to human mediator immediately · safety log</span>
+      </div>
+      <div class="wf-box accent" style="flex-direction: column; padding: 12px; min-height: 80px;">
+        <strong style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em;">NEW-INFO</strong>
+        <span style="font-size: 12px; margin-top: 4px;">Material fact added · pauses to acknowledge</span>
+      </div>
+      <div class="wf-box accent" style="flex-direction: column; padding: 12px; min-height: 80px;">
+        <strong style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em;">RESOLUTION</strong>
+        <span style="font-size: 12px; margin-top: 4px;">Both parents align · proposes close + summary</span>
+      </div>
+    </div>
+
+    <div class="wf-annotation">
+      <strong>Intervention budget</strong>
+      Max 1 intervention per 4 messages by default. Overridable per-user. Prevents the mediator from feeling like a hall monitor.
+    </div>
+    <div class="wf-annotation">
+      <strong>Threat detection · zero-trust</strong>
+      Threats and coercive control language bypass the AI mediator entirely. Routed to a human mediator within 15 minutes and (with consent) logged for downstream legal use. Never silenced, never softened.
+    </div>
+  </div>
+
+  <!-- DETERMINISM CONTRACT -->
+  <div class="wf-frame">
+    <span class="wf-label">Contract · AI-determinism layer</span>
+    <h2 class="display-s mb-3">What every page promises a downstream agent</h2>
+    <div class="wf-grid wf-grid-2">
+      <div>
+        <div class="eyebrow mb-2">Identity</div>
+        <ul class="ai-list" style="margin: 0;">
+          <li>Schema.org JSON-LD on every page describing the component</li>
+          <li>Stable, lowercase, kebab-case URLs</li>
+          <li>ARIA roles + labels on every interactive region</li>
+        </ul>
+      </div>
+      <div>
+        <div class="eyebrow mb-2">Action surface</div>
+        <ul class="ai-list" style="margin: 0;">
+          <li><code style="font-family: var(--font-mono); background: var(--cream); padding: 1px 5px; border-radius: 3px;">data-action</code> on every button (intent verb)</li>
+          <li><code style="font-family: var(--font-mono); background: var(--cream); padding: 1px 5px; border-radius: 3px;">data-component</code> on every region</li>
+          <li><code style="font-family: var(--font-mono); background: var(--cream); padding: 1px 5px; border-radius: 3px;">data-thread / data-mediator-event / data-reason</code> for runtime state</li>
+        </ul>
+      </div>
+      <div>
+        <div class="eyebrow mb-2">Read API parity</div>
+        <ul class="ai-list" style="margin: 0;">
+          <li>Every visible artefact has a JSON endpoint: <code style="font-family: var(--font-mono); background: var(--cream); padding: 1px 5px; border-radius: 3px;">/api/threads/:id</code></li>
+          <li>Summaries are first-class records, not generated on-the-fly</li>
+          <li>Court exports are deterministic given the thread state</li>
+        </ul>
+      </div>
+      <div>
+        <div class="eyebrow mb-2">Agent capabilities</div>
+        <ul class="ai-list" style="margin: 0;">
+          <li>Tools surface: list threads · summarise · request swap · check tone · export</li>
+          <li>Read-only by default; mutating tools require user-issued capability token</li>
+          <li>All agent activity logged to the same thread record as a typed event</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <div class="shell">
+    <div class="row" style="justify-content: space-between; align-items: center; padding: 0;">
+      <div class="brand">
+        <span class="brand-mark">N</span>
+        New Start · wireframe
+      </div>
+      <div style="font-family: var(--font-mono); font-size: 12px; opacity: 0.6;">
+        <a href="index.html" style="display: inline; margin-right: 24px;">View web template</a>
+        <a href="mobile.html" style="display: inline;">View phone app</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

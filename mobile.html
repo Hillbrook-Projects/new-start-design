@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>New Start — Phone app</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="shell nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">N</span>
+      <span>New Start <span style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-mute); margin-left: 8px;">Phone app</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Web template</a>
+      <a href="wireframe.html">Wireframe</a>
+      <a href="mobile.html" style="color: var(--ink); border-bottom-color: var(--ink);">Phone app</a>
+    </div>
+    <div class="nav-cta">
+      <span class="eyebrow">iOS / Android · 320pt</span>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================================ -->
+<!-- INTRO -->
+<!-- ============================================================ -->
+<section class="hero" style="padding-bottom: var(--r-5);">
+  <div class="shell" style="text-align: center; max-width: 760px;">
+    <span class="eyebrow">Phone app · primary screens</span>
+    <h1 class="display-l mt-3">Calm in the pocket.</h1>
+    <p class="lede mt-3">
+      The phone app strips back to the three things you reach for daily:
+      a mediated thread, a calendar swap to approve, and one quiet moment of perspective.
+      Three more screens cover the rest of the surface — kids, healing, court export.
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- PHONES ROW 1 — primary screens -->
+<!-- ============================================================ -->
+<section class="phones-stage">
+  <div class="shell">
+    <div class="section-head">
+      <span class="eyebrow">Primary screens</span>
+      <h2 class="display-l">The three you'll open daily.</h2>
+    </div>
+
+    <div class="phones-row">
+
+      <!-- PHONE 1 — Mediated chat with intervention -->
+      <div>
+        <div class="phone" data-screen="chat">
+          <div class="phone-screen">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-status">
+              <span>9:41</span>
+              <div class="right"><span>5G</span><span>92%</span></div>
+            </div>
+            <div class="phone-header">
+              <div class="h-icon">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+              </div>
+              <div class="h-title">Jamie</div>
+              <div class="h-icon" style="background: var(--lilac-soft); color: #6E5A82;" aria-label="Mediator active">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </div>
+            </div>
+
+            <div class="phone-body" style="overflow-y: auto;">
+              <div style="text-align: center; font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-mute); margin: 8px 0;">Today · 7:42 PM</div>
+
+              <div class="p-msg them">
+                <div class="p-avatar avatar-a">JM</div>
+                <div class="p-bubble">Why does this always happen with you? You said Saturday and now you're flipping.</div>
+              </div>
+              <div class="p-msg you">
+                <div class="p-bubble">I'm not flipping. School sent the excursion form this morning.</div>
+              </div>
+
+              <div class="p-intervene">
+                <strong>Mediator · tone &amp; new info</strong>
+                The original question was Saturday pickup. A new fact — the excursion — changed things. Let's address that first.
+                <div style="display: flex; gap: 6px; margin-top: 8px;">
+                  <span class="chip chip-accent" style="font-size: 10px; padding: 4px 8px;">Continue</span>
+                  <span class="chip" style="font-size: 10px; padding: 4px 8px;">Dismiss</span>
+                </div>
+              </div>
+
+              <div class="p-msg them">
+                <div class="p-avatar avatar-a">JM</div>
+                <div class="p-bubble">Fair. What time does it leave?</div>
+              </div>
+            </div>
+
+            <div class="p-composer">
+              <div class="p-composer-input">Reply — tone-checked before send</div>
+              <div class="p-send">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </div>
+            </div>
+
+            <div class="phone-tabs">
+              <div class="phone-tab active">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                Chat
+              </div>
+              <div class="phone-tab">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/></svg>
+                Calendar
+              </div>
+              <div class="phone-tab">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                Today
+              </div>
+              <div class="phone-tab">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                Settings
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-cap">01 · Mediated thread</div>
+      </div>
+
+      <!-- PHONE 2 — Calendar swap approval -->
+      <div>
+        <div class="phone" data-screen="swap">
+          <div class="phone-screen">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-status">
+              <span>9:41</span>
+              <div class="right"><span>5G</span><span>92%</span></div>
+            </div>
+            <div class="phone-header">
+              <div class="h-icon">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+              </div>
+              <div class="h-title">Calendar</div>
+              <div class="h-icon">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </div>
+            </div>
+
+            <div class="phone-body" style="background: var(--cream-soft); overflow-y: auto;">
+
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                <div>
+                  <div style="font-family: var(--font-display); font-size: 18px;">April 2026</div>
+                  <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.1em; color: var(--ink-mute); text-transform: uppercase;">Term 2 · synced</div>
+                </div>
+                <div style="display: flex; gap: 4px;">
+                  <div class="h-icon" style="width: 26px; height: 26px; background: var(--white); border: 1px solid var(--line);">
+                    <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+                  </div>
+                  <div class="h-icon" style="width: 26px; height: 26px; background: var(--white); border: 1px solid var(--line);">
+                    <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mini calendar strip -->
+              <div style="display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; margin-bottom: 14px;">
+                <div style="text-align: center; font-family: var(--font-mono); font-size: 9px; color: var(--ink-mute); padding: 4px 0;">M</div>
+                <div style="text-align: center; font-family: var(--font-mono); font-size: 9px; color: var(--ink-mute); padding: 4px 0;">T</div>
+                <div style="text-align: center; font-family: var(--font-mono); font-size: 9px; color: var(--ink-mute); padding: 4px 0;">W</div>
+                <div style="text-align: center; font-family: var(--font-mono); font-size: 9px; color: var(--ink-mute); padding: 4px 0;">T</div>
+                <div style="text-align: center; font-family: var(--font-mono); font-size: 9px; color: var(--ink-mute); padding: 4px 0;">F</div>
+                <div style="text-align: center; font-family: var(--font-mono); font-size: 9px; color: var(--ink-mute); padding: 4px 0;">S</div>
+                <div style="text-align: center; font-family: var(--font-mono); font-size: 9px; color: var(--ink-mute); padding: 4px 0;">S</div>
+
+                <div style="text-align: center; font-size: 11px; padding: 6px 0; background: var(--white); border-radius: 4px;">6</div>
+                <div style="text-align: center; font-size: 11px; padding: 6px 0; background: var(--sage-soft); border-radius: 4px; font-weight: 600;">7</div>
+                <div style="text-align: center; font-size: 11px; padding: 6px 0; background: var(--white); border-radius: 4px;">8</div>
+                <div style="text-align: center; font-size: 11px; padding: 6px 0; background: var(--white); border-radius: 4px;">9</div>
+                <div style="text-align: center; font-size: 11px; padding: 6px 0; background: var(--coral-soft); border-radius: 4px;">10</div>
+                <div style="text-align: center; font-size: 11px; padding: 6px 0; background: var(--coral-soft); border-radius: 4px;">11</div>
+                <div style="text-align: center; font-size: 11px; padding: 6px 0; background: var(--coral-soft); border-radius: 4px;">12</div>
+              </div>
+
+              <!-- Swap request card -->
+              <div class="p-card" style="border-color: var(--lilac); background: var(--white);">
+                <div class="sub">Swap request · from Jamie</div>
+                <div class="ttl">Saturday 10 → Friday 9</div>
+                <div class="body">Jamie's asked to take Kyan Friday instead of Saturday — work conference came up.</div>
+                <div class="p-swap">
+                  <div class="col">
+                    <div class="sub">Was</div>
+                    <div class="from">Sat 10 · Jamie</div>
+                  </div>
+                  <div class="arrow">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                  </div>
+                  <div class="col">
+                    <div class="sub">Now</div>
+                    <div class="to">Fri 9 · Jamie</div>
+                  </div>
+                </div>
+                <div class="p-actions">
+                  <div class="a a-no">Counter-offer</div>
+                  <div class="a a-yes">Approve</div>
+                </div>
+              </div>
+
+              <div class="p-card">
+                <div class="sub">This week</div>
+                <div class="ttl" style="font-size: 14px;">Kyan haircut · Tue 6pm</div>
+                <div style="display: flex; gap: 6px; margin-top: 8px;">
+                  <span class="chip" style="font-size: 10px; padding: 3px 7px;">Both confirmed</span>
+                  <span class="chip" style="font-size: 10px; padding: 3px 7px; background: var(--sage-soft); border-color: var(--sage); color: var(--sage-deep);">50/50 cost</span>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="phone-tabs">
+              <div class="phone-tab">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                Chat
+              </div>
+              <div class="phone-tab active">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/></svg>
+                Calendar
+              </div>
+              <div class="phone-tab">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                Today
+              </div>
+              <div class="phone-tab">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="3"/></svg>
+                Settings
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-cap">02 · Swap approval</div>
+      </div>
+
+      <!-- PHONE 3 — Today (wins + mantra) -->
+      <div>
+        <div class="phone" data-screen="today">
+          <div class="phone-screen">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-status">
+              <span>9:41</span>
+              <div class="right"><span>5G</span><span>92%</span></div>
+            </div>
+            <div class="phone-header">
+              <div class="h-icon" style="background: transparent;"></div>
+              <div class="h-title">Today</div>
+              <div class="h-icon">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M16 12l-4 4-4-4M12 8v8"/></svg>
+              </div>
+            </div>
+
+            <div class="phone-body" style="background: var(--cream-soft); overflow-y: auto;">
+
+              <div style="margin-bottom: 12px;">
+                <div style="font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.14em; color: var(--ink-mute); text-transform: uppercase;">Tuesday · 21 April</div>
+                <div style="font-family: var(--font-display); font-size: 22px; letter-spacing: -0.02em; margin-top: 2px;">Good morning, Sam.</div>
+              </div>
+
+              <div class="p-hero-card">
+                <div class="lbl">Mantra · day 67</div>
+                <blockquote>You are not the version of yourself who left. You are the one who's still showing up.</blockquote>
+              </div>
+
+              <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.14em; color: var(--ink-mute); text-transform: uppercase; margin: 12px 0 8px;">This week's wins</div>
+
+              <div class="p-win-row">
+                <div class="tick">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>Resolved haircut booking in 2 days</div>
+              </div>
+              <div class="p-win-row">
+                <div class="tick">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>Approved swap with no back-and-forth</div>
+              </div>
+              <div class="p-win-row">
+                <div class="tick">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>Used tone-check twice before sending</div>
+              </div>
+
+              <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.14em; color: var(--ink-mute); text-transform: uppercase; margin: 14px 0 8px;">From Kyan</div>
+
+              <div class="p-card" style="background: var(--sage-soft); border-color: #BAD0C9;">
+                <div class="sub">Mon 4:12pm</div>
+                <div style="font-size: 13px; margin: 6px 0; line-height: 1.4;">"Can I have a sleepover at Tom's on Friday? I want to ask in person."</div>
+                <span class="chip" style="font-size: 10px; padding: 3px 8px; background: var(--white); border-color: #BAD0C9;">Discuss in person</span>
+              </div>
+
+            </div>
+
+            <div class="phone-tabs">
+              <div class="phone-tab">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                Chat
+              </div>
+              <div class="phone-tab">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/></svg>
+                Calendar
+              </div>
+              <div class="phone-tab active">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                Today
+              </div>
+              <div class="phone-tab">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="3"/></svg>
+                Settings
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-cap">03 · Today / wins</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- PHONES ROW 2 — secondary screens -->
+<!-- ============================================================ -->
+<section class="phones-stage" style="background: linear-gradient(180deg, #2C3E50 0%, #1A2332 100%); padding-top: var(--r-7);">
+  <div class="shell">
+    <div class="section-head">
+      <span class="eyebrow">Secondary screens</span>
+      <h2 class="display-l">Kids, healing, and what you take to court.</h2>
+    </div>
+
+    <div class="phones-row">
+
+      <!-- PHONE 4 — Kids Q&A -->
+      <div>
+        <div class="phone" data-screen="kids">
+          <div class="phone-screen">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-status">
+              <span>9:41</span>
+              <div class="right"><span>5G</span><span>92%</span></div>
+            </div>
+            <div class="phone-header">
+              <div class="h-icon">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+              </div>
+              <div class="h-title">Kyan &amp; Ari</div>
+              <div class="h-icon" style="background: var(--coral-soft); color: #B8521E;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </div>
+            </div>
+
+            <div class="phone-body" style="background: var(--cream-soft); overflow-y: auto;">
+
+              <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.14em; color: var(--ink-mute); text-transform: uppercase; margin-bottom: 10px;">Recent questions</div>
+
+              <div class="p-card" style="border-color: var(--coral); background: var(--white);">
+                <div style="display: flex; gap: 10px; align-items: center; margin-bottom: 8px;">
+                  <div class="p-avatar avatar-a" style="width: 32px; height: 32px;">KY</div>
+                  <div>
+                    <div style="font-size: 13px; font-weight: 600;">Kyan · 12</div>
+                    <div class="sub" style="font-size: 9px;">Mon 4:12pm</div>
+                  </div>
+                </div>
+                <div style="font-size: 13px; line-height: 1.4; color: var(--ink);">"Can I have a sleepover at Tom's on Friday? Mum and Dad can both say what they think."</div>
+                <div style="display: flex; gap: 6px; margin-top: 10px;">
+                  <span class="chip" style="font-size: 10px; padding: 4px 8px; background: var(--cream); border-color: var(--line);">Both replied: Yes</span>
+                </div>
+              </div>
+
+              <div class="p-card" style="background: var(--white);">
+                <div style="display: flex; gap: 10px; align-items: center; margin-bottom: 8px;">
+                  <div class="p-avatar avatar-b" style="width: 32px; height: 32px; background: var(--lilac);">AR</div>
+                  <div>
+                    <div style="font-size: 13px; font-weight: 600;">Ari · 9</div>
+                    <div class="sub" style="font-size: 9px;">Sun 11:08am</div>
+                  </div>
+                </div>
+                <div style="font-size: 13px; line-height: 1.4; color: var(--ink);">"I want to do art class next term. Want to ask in person."</div>
+                <div style="display: flex; gap: 6px; margin-top: 10px;">
+                  <span class="chip" style="font-size: 10px; padding: 4px 8px; background: var(--sage-soft); border-color: var(--sage); color: var(--sage-deep);">Discuss in person</span>
+                </div>
+              </div>
+
+              <div class="p-card" style="background: var(--white);">
+                <div style="display: flex; gap: 10px; align-items: center; margin-bottom: 8px;">
+                  <div class="p-avatar avatar-a" style="width: 32px; height: 32px;">KY</div>
+                  <div>
+                    <div style="font-size: 13px; font-weight: 600;">Kyan · 12</div>
+                    <div class="sub" style="font-size: 9px;">Sat 6:30pm</div>
+                  </div>
+                </div>
+                <div style="font-size: 13px; line-height: 1.4; color: var(--ink);">"New footy boots — mine are too small. Both of you?"</div>
+                <div style="display: flex; gap: 6px; margin-top: 10px;">
+                  <span class="chip" style="font-size: 10px; padding: 4px 8px; background: var(--coral-soft); border-color: var(--coral); color: #B8521E;">Resolved · 50/50</span>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="phone-tabs">
+              <div class="phone-tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>Chat</div>
+              <div class="phone-tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="4" width="18" height="18" rx="2"/></svg>Calendar</div>
+              <div class="phone-tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/></svg>Today</div>
+              <div class="phone-tab active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Kids</div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-cap">04 · Kids' channel</div>
+      </div>
+
+      <!-- PHONE 5 — Healing -->
+      <div>
+        <div class="phone" data-screen="healing">
+          <div class="phone-screen">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-status">
+              <span>9:41</span>
+              <div class="right"><span>5G</span><span>92%</span></div>
+            </div>
+            <div class="phone-header" style="background: var(--lilac-soft); border-color: var(--lilac);">
+              <div class="h-icon" style="background: transparent;"></div>
+              <div class="h-title" style="color: #6E5A82;">Healing</div>
+              <div class="h-icon" style="background: var(--white); color: #6E5A82;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </div>
+            </div>
+
+            <div class="phone-body" style="background: linear-gradient(180deg, var(--lilac-soft) 0%, var(--cream-soft) 30%); overflow-y: auto;">
+
+              <div style="margin-bottom: 14px;">
+                <div style="font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.14em; color: #6E5A82; text-transform: uppercase; margin-bottom: 6px;">Private · only you</div>
+                <div style="font-family: var(--font-display); font-size: 20px; letter-spacing: -0.02em; line-height: 1.2;">Take what you need.</div>
+              </div>
+
+              <div class="p-card" style="background: var(--white); border-color: var(--lilac);">
+                <div class="sub" style="color: #6E5A82;">Continue reading</div>
+                <div class="ttl" style="font-size: 16px;">Attachment styles · day 3 of 7</div>
+                <div style="height: 4px; background: var(--cream); border-radius: 2px; margin: 10px 0;">
+                  <div style="width: 45%; height: 100%; background: var(--lilac); border-radius: 2px;"></div>
+                </div>
+                <div style="font-size: 11px; color: var(--ink-mute);">"How avoidance shows up in conflict"</div>
+              </div>
+
+              <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.14em; color: var(--ink-mute); text-transform: uppercase; margin: 14px 0 8px;">Library</div>
+
+              <div class="p-card" style="background: var(--white); padding: 12px;">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <div style="width: 36px; height: 36px; border-radius: 8px; background: var(--lilac-soft); display: grid; place-items: center; color: #6E5A82;">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                  </div>
+                  <div style="flex: 1;">
+                    <div style="font-size: 13px; font-weight: 500;">The five love languages</div>
+                    <div style="font-size: 11px; color: var(--ink-mute);">6 essays · 20 min</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-card" style="background: var(--white); padding: 12px;">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <div style="width: 36px; height: 36px; border-radius: 8px; background: var(--sage-soft); display: grid; place-items: center; color: var(--sage-deep);">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/></svg>
+                  </div>
+                  <div style="flex: 1;">
+                    <div style="font-size: 13px; font-weight: 500;">Why it ended · reflections</div>
+                    <div style="font-size: 11px; color: var(--ink-mute);">Guided · own pace</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-card" style="background: var(--white); padding: 12px;">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <div style="width: 36px; height: 36px; border-radius: 8px; background: var(--coral-soft); display: grid; place-items: center; color: #B8521E;">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                  </div>
+                  <div style="flex: 1;">
+                    <div style="font-size: 13px; font-weight: 500;">Grief stages</div>
+                    <div style="font-size: 11px; color: var(--ink-mute);">5 chapters · self-paced</div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="phone-tabs">
+              <div class="phone-tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>Chat</div>
+              <div class="phone-tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="4" width="18" height="18" rx="2"/></svg>Calendar</div>
+              <div class="phone-tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/></svg>Today</div>
+              <div class="phone-tab active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>Healing</div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-cap">05 · Healing library</div>
+      </div>
+
+      <!-- PHONE 6 — Court export -->
+      <div>
+        <div class="phone" data-screen="export">
+          <div class="phone-screen">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-status">
+              <span>9:41</span>
+              <div class="right"><span>5G</span><span>92%</span></div>
+            </div>
+            <div class="phone-header">
+              <div class="h-icon">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+              </div>
+              <div class="h-title">Summary</div>
+              <div class="h-icon">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </div>
+            </div>
+
+            <div class="phone-body" style="background: var(--cream-soft); overflow-y: auto;">
+
+              <div style="margin-bottom: 12px;">
+                <div style="font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.14em; color: var(--sage-deep); text-transform: uppercase; margin-bottom: 4px; display: flex; align-items: center; gap: 6px;">
+                  <span style="width: 6px; height: 6px; border-radius: 50%; background: var(--sage);"></span>
+                  Closed · AI summary
+                </div>
+                <div style="font-family: var(--font-display); font-size: 17px; letter-spacing: -0.02em; line-height: 1.25;">Kyan's haircut · school photos</div>
+              </div>
+
+              <div class="p-card" style="background: var(--white);">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                  <div>
+                    <div class="sub" style="font-size: 9px;">Duration</div>
+                    <div style="font-size: 13px; font-weight: 500; margin-top: 2px;">4 days</div>
+                  </div>
+                  <div>
+                    <div class="sub" style="font-size: 9px;">Messages</div>
+                    <div style="font-size: 13px; font-weight: 500; margin-top: 2px;">12</div>
+                  </div>
+                  <div>
+                    <div class="sub" style="font-size: 9px;">Interventions</div>
+                    <div style="font-size: 13px; font-weight: 500; margin-top: 2px;">2 · tone, deadlock</div>
+                  </div>
+                  <div>
+                    <div class="sub" style="font-size: 9px;">Final tone</div>
+                    <div style="font-size: 13px; font-weight: 500; margin-top: 2px; color: var(--green-ok);">Cooperative</div>
+                  </div>
+                </div>
+              </div>
+
+              <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.14em; color: var(--ink-mute); text-transform: uppercase; margin: 14px 0 6px;">Resolution</div>
+              <div style="font-size: 13px; line-height: 1.5; padding-left: 10px; border-left: 2px solid var(--sage); color: var(--ink-soft);">
+                Tuesday 6pm before school photos. 50/50 cost split. Salon near Sam's house (Kyan's preference).
+              </div>
+
+              <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.14em; color: var(--ink-mute); text-transform: uppercase; margin: 14px 0 6px;">For next time</div>
+              <div style="font-size: 12px; line-height: 1.5; color: var(--ink-soft);">
+                Bring up logistics earlier · cost splits go fastest when proposed alongside the request.
+              </div>
+
+              <div style="margin-top: 16px; display: flex; flex-direction: column; gap: 6px;">
+                <div class="a a-yes" style="text-align: center; padding: 11px; border-radius: 10px; background: var(--ink); color: var(--cream-soft); font-size: 12px; font-weight: 500;">Export · court-ready PDF</div>
+                <div class="a a-no" style="text-align: center; padding: 11px; border-radius: 10px; background: var(--white); border: 1px solid var(--line); color: var(--ink); font-size: 12px; font-weight: 500;">Export · conversational</div>
+                <div class="a a-no" style="text-align: center; padding: 11px; border-radius: 10px; background: var(--white); border: 1px solid var(--line); color: var(--ink); font-size: 12px; font-weight: 500;">Structured JSON</div>
+              </div>
+
+            </div>
+
+            <div class="phone-tabs">
+              <div class="phone-tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>Chat</div>
+              <div class="phone-tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="4" width="18" height="18" rx="2"/></svg>Calendar</div>
+              <div class="phone-tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/></svg>Today</div>
+              <div class="phone-tab active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>Summary</div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-cap">06 · Court export</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- DESIGN NOTES -->
+<!-- ============================================================ -->
+<section class="section">
+  <div class="shell">
+    <div class="section-head">
+      <span class="eyebrow">Phone design notes</span>
+      <h2 class="display-m">Pocket-grade calm.</h2>
+    </div>
+
+    <div class="pillars">
+      <article class="pillar">
+        <span class="pillar-tag">01</span>
+        <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
+        <h3>320pt canvas</h3>
+        <p>Designed at iPhone mini width. If it works there, it works on every other phone.</p>
+      </article>
+
+      <article class="pillar accent-lilac">
+        <span class="pillar-tag">02</span>
+        <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Thumb-zone first</h3>
+        <p>Every primary action sits inside the bottom-third reach. The mediator chips are touchable without a grip shift.</p>
+      </article>
+
+      <article class="pillar accent-coral">
+        <span class="pillar-tag">03</span>
+        <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+        <h3>Cross-channel routing</h3>
+        <p>SMS, WhatsApp, in-app — same mediator, same summary, one record. Pick the channel where the other parent already is.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="shell">
+    <div class="row" style="justify-content: space-between; align-items: center; padding: 0;">
+      <div class="brand">
+        <span class="brand-mark">N</span>
+        New Start · phone app
+      </div>
+      <div style="font-family: var(--font-mono); font-size: 12px; opacity: 0.6;">
+        <a href="index.html" style="display: inline; margin-right: 24px;">View web template</a>
+        <a href="wireframe.html" style="display: inline;">View wireframe</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

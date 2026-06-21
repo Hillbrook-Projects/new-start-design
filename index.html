@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>New Start — Co-parenting, mediated</title>
+<meta name="description" content="Mediated communication for separated co-parents. Calmer conversations, clearer outcomes, court-ready summaries." />
+
+<!-- Determinism layer: machine-readable identity for AI agents -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "New Start",
+  "applicationCategory": "FamilyApplication",
+  "operatingSystem": "Web, iOS, Android",
+  "description": "A neutral third-party mediator (AI or human) sits between separated co-parents, intervenes when conversations drift, and produces court-ready summaries.",
+  "featureList": [
+    "AI-mediated messaging across SMS, WhatsApp, and in-app chat",
+    "Co-parenting calendar with shared approvals",
+    "Per-thread AI summaries with court-ready exports",
+    "Healing library: attachment styles, love languages, recovery",
+    "Kids' question channel with parent nomination",
+    "Daily mantras and mediation prompts"
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- NAV -->
+<!-- ============================================================ -->
+<header class="nav" data-component="nav">
+  <div class="shell nav-inner">
+    <a class="brand" href="#" aria-label="New Start home">
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <span>New Start</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#how">How it works</a>
+      <a href="#mediation">Mediation</a>
+      <a href="#calendar">Calendar</a>
+      <a href="#summaries">AI Summaries</a>
+      <a href="#healing">Healing</a>
+      <a href="#kids">Kids</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="#sign-in">Sign in</a>
+      <a class="btn btn-primary" href="#start" data-action="onboard.begin">Start a new chapter</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================================ -->
+<!-- HERO -->
+<!-- ============================================================ -->
+<section class="hero">
+  <div class="shell hero-grid">
+    <div>
+      <span class="eyebrow hero-eyebrow">Co-parenting, mediated</span>
+      <h1 class="display-xl">
+        Less back-and-forth.<br />
+        More <em>resolved.</em>
+      </h1>
+      <p class="lede">
+        A neutral mediator — AI or a real person — sits inside every conversation
+        with your co-parent. When the tone drifts or the thread stalls, it steps
+        in, names what's happening, and helps you both move to an outcome.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#start" data-action="onboard.begin">Start a new chapter</a>
+        <a class="btn btn-line" href="#how">See how it works</a>
+      </div>
+      <div class="hero-trust" role="list">
+        <div class="trust-item" role="listitem">
+          <div class="num">47%</div>
+          <div class="lab">Fewer reply cycles per topic</div>
+        </div>
+        <div class="trust-item" role="listitem">
+          <div class="num">2.3 days</div>
+          <div class="lab">Avg. time to resolution</div>
+        </div>
+        <div class="trust-item" role="listitem">
+          <div class="num">100%</div>
+          <div class="lab">Court-exportable record</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mediator intervention preview card -->
+    <div class="hero-art" data-component="mediation-preview">
+      <div class="mediator-card">
+        <div class="mediator-row">
+          <div class="avatar avatar-a" aria-hidden="true">JM</div>
+          <div style="flex:1">
+            <div class="bubble-meta">
+              <span class="name">Jamie</span>
+              <span class="time">Mon 7:42pm</span>
+            </div>
+            <div class="bubble-text">Why does this always happen with you? You said Saturday and now you're flipping.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mediator-card">
+        <div class="mediator-row">
+          <div class="avatar avatar-b" aria-hidden="true">SA</div>
+          <div style="flex:1">
+            <div class="bubble-meta">
+              <span class="name">Sam</span>
+              <span class="time">Mon 7:44pm</span>
+            </div>
+            <div class="bubble-text">I'm not flipping. The school sent the excursion form this morning.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mediator-card intervention" data-event="mediator.intervention" data-reason="tone-drift">
+        <div class="mediator-row">
+          <div class="avatar avatar-mediator" aria-hidden="true">NS</div>
+          <div style="flex:1">
+            <div class="bubble-meta">
+              <span class="name">New Start</span>
+              <span class="role">Mediator</span>
+              <span class="time">Mon 7:45pm</span>
+            </div>
+            <div class="bubble-text">
+              I want to pause this for a moment. The original question was about Kyan's
+              Saturday pickup. A new fact — the excursion form — just changed the picture.
+              <strong style="font-weight:600">Let's address the new info first, then return to Saturday.</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mediator-card">
+        <div class="mediator-row">
+          <div class="avatar avatar-a" aria-hidden="true">JM</div>
+          <div style="flex:1">
+            <div class="bubble-meta">
+              <span class="name">Jamie</span>
+              <span class="time">Mon 7:48pm</span>
+            </div>
+            <div class="bubble-text">Fair. Send me the form. What time does it leave?</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- PILLARS -->
+<!-- ============================================================ -->
+<section class="section" id="how">
+  <div class="shell">
+    <div class="section-head">
+      <span class="eyebrow">What the app does</span>
+      <h2 class="display-l">Six things, done quietly and well.</h2>
+      <p class="lede mt-3">No gimmicks. No badges. Just the work of keeping a household
+        of two-homes running, with someone neutral keeping the temperature down.</p>
+    </div>
+
+    <div class="pillars" data-component="pillar-grid">
+
+      <article class="pillar" data-pillar="mediation">
+        <span class="pillar-tag">01</span>
+        <div class="pillar-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </div>
+        <h3>Mediated messaging</h3>
+        <p>SMS, WhatsApp or in-app. The mediator listens silently until the conversation needs it — drift, tone, deadlock — then names it.</p>
+      </article>
+
+      <article class="pillar" data-pillar="calendar">
+        <span class="pillar-tag">02</span>
+        <div class="pillar-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </div>
+        <h3>Shared calendar &amp; swaps</h3>
+        <p>Weekend swaps, holiday rotations, school terms, public holidays. One-tap approvals. Both calendars updated automatically.</p>
+      </article>
+
+      <article class="pillar accent-coral" data-pillar="summaries">
+        <span class="pillar-tag">03</span>
+        <div class="pillar-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </div>
+        <h3>AI &amp; court-ready summaries</h3>
+        <p>Every thread closes with: topic, total emails, final resolution, takeaways, and suggestions. Export for court, mediation, or your own records.</p>
+      </article>
+
+      <article class="pillar" data-pillar="checklists">
+        <span class="pillar-tag">04</span>
+        <div class="pillar-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        </div>
+        <h3>Two-home checklists</h3>
+        <p>Uniforms at both houses. Contact details updated. Medicare cards. Passport renewals. The boring infrastructure of two-home parenting, kept current.</p>
+      </article>
+
+      <article class="pillar accent-lilac" data-pillar="healing">
+        <span class="pillar-tag">05</span>
+        <div class="pillar-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <h3>Healing library</h3>
+        <p>Attachment styles, love languages, recovery essays, why-it-ended reflections. Private to you. Optional. Never required.</p>
+      </article>
+
+      <article class="pillar accent-coral" data-pillar="kids">
+        <span class="pillar-tag">06</span>
+        <div class="pillar-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3>A channel for the kids</h3>
+        <p>Kids can post a question — birthday party RSVP, sleepover, footy boots — and nominate "ask in person" or "answer in the app." Both parents see it.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- DASHBOARD MOCK -->
+<!-- ============================================================ -->
+<section class="section" id="mediation">
+  <div class="shell">
+    <div class="section-head">
+      <span class="eyebrow">In the app</span>
+      <h2 class="display-l">The dashboard, while a real conversation is happening.</h2>
+      <p class="lede mt-3">Live thread on the left, ongoing AI summary on the right. When the
+        thread closes, the summary is what gets saved to your record — and what you can export.</p>
+    </div>
+
+    <div class="dash" role="region" aria-label="Application dashboard preview" data-component="dashboard">
+      <div class="dash-bar">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dash-url">app.newstart.co/threads/kyan-school-pickup</span>
+      </div>
+
+      <div class="dash-body">
+
+        <!-- SIDEBAR -->
+        <aside class="dash-side" aria-label="Navigation">
+          <div class="side-section">
+            <div class="side-label">Today</div>
+            <a class="side-link active" href="#" data-action="thread.open" data-thread="kyan-pickup">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              Active thread <span class="count">2</span>
+            </a>
+            <a class="side-link" href="#">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/></svg>
+              Calendar
+            </a>
+            <a class="side-link" href="#">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              Summaries
+            </a>
+            <a class="side-link" href="#">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="9 11 12 14 22 4"/></svg>
+              Checklists
+            </a>
+          </div>
+
+          <div class="side-section">
+            <div class="side-label">For you</div>
+            <a class="side-link" href="#">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              Healing
+            </a>
+            <a class="side-link" href="#">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              Daily mantra
+            </a>
+          </div>
+
+          <div class="side-section">
+            <div class="side-label">For Kyan &amp; Ari</div>
+            <a class="side-link" href="#">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+              Kids questions <span class="count">1</span>
+            </a>
+          </div>
+        </aside>
+
+        <!-- MAIN: thread -->
+        <main class="dash-main">
+          <header class="dash-head">
+            <div>
+              <h2>Kyan — Saturday pickup</h2>
+              <p>Thread started Monday 7:42pm · Mediator: AI · Topic: scheduling</p>
+            </div>
+            <div class="row">
+              <button class="btn btn-line" data-action="thread.escalate">Escalate to human</button>
+              <button class="btn btn-primary" data-action="thread.summarise">Close &amp; summarise</button>
+            </div>
+          </header>
+
+          <div class="thread" role="log" aria-live="polite">
+            <div class="msg them">
+              <div class="avatar avatar-a" aria-hidden="true">JM</div>
+              <div>
+                <div class="msg-bubble">Why does this always happen with you? You said Saturday and now you're flipping.</div>
+                <div class="msg-time">Jamie · 7:42pm</div>
+              </div>
+            </div>
+
+            <div class="msg you">
+              <div class="avatar avatar-b" aria-hidden="true">SA</div>
+              <div>
+                <div class="msg-bubble">I'm not flipping. The school sent the excursion form this morning. Kyan would be away till 4.</div>
+                <div class="msg-time">Sam · 7:44pm</div>
+              </div>
+            </div>
+
+            <div class="msg system">
+              <div class="intervene" data-mediator-event="intervention" data-reason="new-information">
+                <div class="avatar avatar-mediator" aria-hidden="true">NS</div>
+                <div class="intervene-text">
+                  <strong>Mediator note · new information surfaced</strong>
+                  The original question was about Saturday pickup. A new fact — Kyan's excursion form — just changed the picture. Let's address the new info first, then return to pickup time.
+                  <div class="intervene-actions">
+                    <button class="chip chip-accent" data-action="mediator.accept">Continue with mediator's suggestion</button>
+                    <button class="chip" data-action="mediator.dismiss">Dismiss</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="msg them">
+              <div class="avatar avatar-a" aria-hidden="true">JM</div>
+              <div>
+                <div class="msg-bubble">Fair. Send me the form. What time does it leave?</div>
+                <div class="msg-time">Jamie · 7:48pm</div>
+              </div>
+            </div>
+
+            <div class="msg you">
+              <div class="avatar avatar-b" aria-hidden="true">SA</div>
+              <div>
+                <div class="msg-bubble">8:15am bus from school. Returns 3:45pm. Pickup from school at 4 works for me.</div>
+                <div class="msg-time">Sam · 7:51pm</div>
+              </div>
+            </div>
+
+            <div class="msg system">
+              <div class="intervene" style="background: linear-gradient(90deg, var(--sage-soft) 0%, var(--cream) 100%); border-color: var(--sage);">
+                <div class="avatar avatar-mediator" aria-hidden="true">NS</div>
+                <div class="intervene-text">
+                  <strong style="color: var(--sage-deep);">Mediator note · proposed resolution</strong>
+                  Both of you have aligned on: Saturday pickup at 4pm from school, after the excursion. Shall I lock it into the calendar and close the thread?
+                  <div class="intervene-actions">
+                    <button class="chip chip-accent" data-action="resolution.accept">Lock it in</button>
+                    <button class="chip" data-action="resolution.modify">Modify</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="composer" role="form" aria-label="Send a message">
+            <input type="text" placeholder="Reply to Jamie — tone-checked before send" data-action="message.compose" />
+            <button class="btn btn-line" data-action="message.tone-check">Tone check</button>
+            <button class="btn btn-primary" data-action="message.send">Send</button>
+          </div>
+        </main>
+
+        <!-- RIGHT RAIL: AI summary -->
+        <aside class="dash-rail" aria-label="AI summary panel">
+          <div class="rail-card" data-component="ai-summary" data-thread="kyan-pickup">
+            <h4>Thread summary · live</h4>
+            <div class="summary-row"><span class="k">Topic</span><span class="v">Kyan Saturday pickup</span></div>
+            <div class="summary-row"><span class="k">Messages</span><span class="v">5</span></div>
+            <div class="summary-row"><span class="k">Mediator interventions</span><span class="v">1</span></div>
+            <div class="summary-row"><span class="k">Tone trend</span><span class="v">Heated → Productive</span></div>
+            <div class="summary-row"><span class="k">Status</span><span class="v" style="color: var(--green-ok)">Resolved</span></div>
+
+            <div class="takeaway">
+              <span class="takeaway-title">Resolution</span>
+              Saturday pickup 4pm from school, post-excursion.
+            </div>
+
+            <div class="takeaway">
+              <span class="takeaway-title">Takeaway</span>
+              When a new fact appears mid-thread, surfacing it before re-litigating the original question shortens the cycle by ~60%.
+            </div>
+          </div>
+
+          <div class="rail-card">
+            <h4>This month with Jamie</h4>
+            <div class="summary-row"><span class="k">Threads resolved</span><span class="v">14</span></div>
+            <div class="summary-row"><span class="k">Avg. messages to resolve</span><span class="v">6.2</span></div>
+            <div class="summary-row"><span class="k">Mediator interventions</span><span class="v">9</span></div>
+            <div class="summary-row"><span class="k">Co-parenting wins</span><span class="v" style="color: var(--coral)">7</span></div>
+          </div>
+
+          <div class="rail-card" style="background: var(--cream); border-color: var(--line-strong);">
+            <h4 style="color: var(--ink-soft)">Export</h4>
+            <p class="small muted mb-2">Bundle the last 30 days into a court-ready PDF.</p>
+            <button class="btn btn-line" style="width:100%" data-action="export.court">Generate PDF</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- AI SUMMARY (CLOSE-UP) -->
+<!-- ============================================================ -->
+<section class="section" id="summaries">
+  <div class="shell">
+    <div class="section-head">
+      <span class="eyebrow">When a thread closes</span>
+      <h2 class="display-l">What the AI hands you, every time.</h2>
+    </div>
+
+    <div class="ai-block" data-component="ai-summary-detail">
+      <span class="ai-tag">AI summary · closed thread</span>
+      <h3>Kyan's haircut appointment — 12 emails, resolved</h3>
+      <p class="lede">Both parents agreed Kyan would have his haircut on the Tuesday before
+        school photos, billed split 50/50, booked at the salon near Sam's house.</p>
+
+      <div class="ai-meta">
+        <div class="ai-meta-item"><span class="label">Topic</span><span class="value">Kyan haircut · school photos</span></div>
+        <div class="ai-meta-item"><span class="label">Duration</span><span class="value">4 days, 12 messages</span></div>
+        <div class="ai-meta-item"><span class="label">Interventions</span><span class="value">2 · tone, deadlock</span></div>
+        <div class="ai-meta-item"><span class="label">Final tone</span><span class="value">Cooperative</span></div>
+        <div class="ai-meta-item"><span class="label">Mediator</span><span class="value">AI</span></div>
+      </div>
+
+      <div>
+        <span class="eyebrow">Issues raised</span>
+        <ul class="ai-list">
+          <li>Timing — Tuesday vs. Wednesday vs. Saturday</li>
+          <li>Cost split — full pay vs. 50/50</li>
+          <li>Salon choice — convenience vs. previous stylist</li>
+        </ul>
+      </div>
+
+      <div class="mt-3">
+        <span class="eyebrow">Final resolution</span>
+        <ul class="ai-list">
+          <li>Tuesday 6pm, the week before school photos</li>
+          <li>50/50 split, Sam pays and invoices Jamie via the app</li>
+          <li>Salon near Sam's house (Kyan's preference)</li>
+        </ul>
+      </div>
+
+      <div class="mt-3">
+        <span class="eyebrow">Suggestions for next time</span>
+        <ul class="ai-list">
+          <li>Bring up logistical decisions earlier — 4-day lead time felt tight to both of you</li>
+          <li>Cost splits for shared items resolved fastest when proposed alongside the request</li>
+          <li>Mediator flagged a tone-spike at message 5; you both pulled it back within 1 reply</li>
+        </ul>
+      </div>
+
+      <div class="row mt-4" style="border-top: 1px solid var(--line); padding-top: var(--r-4);">
+        <button class="btn btn-line" data-action="summary.export.pdf">Export as PDF</button>
+        <button class="btn btn-line" data-action="summary.export.court">Court-ready format</button>
+        <button class="btn btn-primary" data-action="summary.archive">Save to record</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- CALENDAR PREVIEW -->
+<!-- ============================================================ -->
+<section class="section" id="calendar">
+  <div class="shell">
+    <div class="section-head">
+      <span class="eyebrow">Shared calendar</span>
+      <h2 class="display-l">School newsletters in. Swap requests through. Both parents synced.</h2>
+    </div>
+
+    <div class="dash" style="padding: 0;">
+      <div class="dash-bar">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dash-url">app.newstart.co/calendar/term-2-2026</span>
+      </div>
+      <div style="padding: var(--r-5);">
+        <div class="row mb-3" style="justify-content: space-between; align-items: center;">
+          <h3 class="display-s">Term 2 · April 2026</h3>
+          <div class="row">
+            <button class="chip">School terms · synced</button>
+            <button class="chip">Public holidays · synced</button>
+            <button class="chip chip-accent" data-action="swap.request">Request a swap</button>
+          </div>
+        </div>
+
+        <div class="cal" role="grid" aria-label="April 2026">
+          <div class="cal-h">Mon</div>
+          <div class="cal-h">Tue</div>
+          <div class="cal-h">Wed</div>
+          <div class="cal-h">Thu</div>
+          <div class="cal-h">Fri</div>
+          <div class="cal-h">Sat</div>
+          <div class="cal-h">Sun</div>
+
+          <div class="cal-d"><div class="day-num">30</div></div>
+          <div class="cal-d"><div class="day-num">31</div></div>
+          <div class="cal-d with-event"><div class="day-num">1</div><div class="ev">Term 2 starts</div></div>
+          <div class="cal-d"><div class="day-num">2</div></div>
+          <div class="cal-d with-event-lilac"><div class="day-num">3</div><div class="ev">Sam · weekend</div></div>
+          <div class="cal-d with-event-lilac"><div class="day-num">4</div><div class="ev">Sam · weekend</div></div>
+          <div class="cal-d with-event-lilac"><div class="day-num">5</div><div class="ev">Sam · weekend</div></div>
+
+          <div class="cal-d"><div class="day-num">6</div></div>
+          <div class="cal-d with-event"><div class="day-num">7</div><div class="ev">Kyan haircut</div></div>
+          <div class="cal-d with-event"><div class="day-num">8</div><div class="ev">School photos</div></div>
+          <div class="cal-d"><div class="day-num">9</div></div>
+          <div class="cal-d with-event-coral"><div class="day-num">10</div><div class="ev">Jamie · weekend</div></div>
+          <div class="cal-d with-event-coral"><div class="day-num">11</div><div class="ev">Jamie · weekend</div></div>
+          <div class="cal-d with-event-coral"><div class="day-num">12</div><div class="ev">Jamie · weekend</div></div>
+
+          <div class="cal-d"><div class="day-num">13</div></div>
+          <div class="cal-d"><div class="day-num">14</div></div>
+          <div class="cal-d with-event"><div class="day-num">15</div><div class="ev">Ari b'day</div></div>
+          <div class="cal-d"><div class="day-num">16</div></div>
+          <div class="cal-d with-event-lilac"><div class="day-num">17</div><div class="ev">Sam · weekend</div></div>
+          <div class="cal-d with-event-lilac"><div class="day-num">18</div><div class="ev">Sam · weekend</div></div>
+          <div class="cal-d with-event"><div class="day-num">19</div><div class="ev">Easter Sunday</div></div>
+
+          <div class="cal-d with-event"><div class="day-num">20</div><div class="ev">Easter Mon (PH)</div></div>
+          <div class="cal-d"><div class="day-num">21</div></div>
+          <div class="cal-d"><div class="day-num">22</div></div>
+          <div class="cal-d"><div class="day-num">23</div></div>
+          <div class="cal-d"><div class="day-num">24</div></div>
+          <div class="cal-d with-event"><div class="day-num">25</div><div class="ev">ANZAC Day</div></div>
+          <div class="cal-d with-event-coral"><div class="day-num">26</div><div class="ev">Jamie · weekend</div></div>
+        </div>
+
+        <p class="small muted mt-3">School newsletters synced from Compass · Sentral · Skoolbag. Public holidays from VIC.gov.au. Swap requests notify the other parent in-app and via email.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- BENTO — DAILY INSPO / HEALING / WINS / KIDS / CHECKLIST -->
+<!-- ============================================================ -->
+<section class="section" id="healing">
+  <div class="shell">
+    <div class="section-head">
+      <span class="eyebrow">The quieter parts</span>
+      <h2 class="display-l">Hope, healing, and the small wins that don't get celebrated anywhere else.</h2>
+    </div>
+
+    <div class="bento">
+
+      <div class="bento-card b-mantra">
+        <span class="eyebrow">Today's mantra</span>
+        <blockquote>You are not the version of yourself who left. You are the one who's still showing up.</blockquote>
+        <cite>Day 67 · One per day, never twice</cite>
+      </div>
+
+      <div class="bento-card b-wins" id="wins">
+        <h3>This week's wins</h3>
+        <p class="small muted mb-2">Quietly tracked. Never thrown back at anyone.</p>
+        <div class="win-row">
+          <div class="win-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div>Resolved haircut booking in 2 days, not 5</div>
+        </div>
+        <div class="win-row">
+          <div class="win-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div>Approved swap without back-and-forth</div>
+        </div>
+        <div class="win-row">
+          <div class="win-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div>Used "tone check" before sending — twice</div>
+        </div>
+      </div>
+
+      <div class="bento-card b-kids" id="kids">
+        <h3>From Kyan &amp; Ari</h3>
+        <p class="small muted mb-2">Kids drop a question, choose how it's answered.</p>
+        <div style="background: var(--white); border-radius: 10px; padding: 12px; margin-top: 8px; border: 1px solid #BAD0C9;">
+          <div class="small muted">Kyan · Mon 4:12pm</div>
+          <div style="font-size: 14px; margin: 4px 0;">"Can I have a sleepover at Tom's on Friday? I want to ask in person."</div>
+          <div class="row" style="gap: 6px;">
+            <span class="chip" style="background: var(--white); border-color: #BAD0C9;">Discuss in person</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="bento-card b-heal">
+        <h3>Healing library</h3>
+        <p>Attachment style assessment · the five love languages · why-it-ended reflections · grief stages · solo parenting recovery. Read at your own pace.</p>
+        <button class="btn btn-line mt-3" data-action="healing.open">Open the library</button>
+      </div>
+
+      <div class="bento-card b-check" id="checklists">
+        <h3>Two-home checklist</h3>
+        <p class="small muted mb-2">Quiet infrastructure. Both houses, in sync.</p>
+        <div class="win-row" style="border-bottom: 1px solid var(--line); padding-bottom: 8px;">
+          <div class="win-tick" style="background: var(--white); border-color: var(--line);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div>School uniforms · both houses (winter)</div>
+        </div>
+        <div class="win-row" style="border-bottom: 1px solid var(--line); padding-bottom: 8px;">
+          <div class="win-tick" style="background: var(--white); border-color: var(--line);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div>Medicare card photocopied · both houses</div>
+        </div>
+        <div class="win-row">
+          <div class="win-tick" style="background: var(--white); border-color: var(--line); opacity: 0.4;"></div>
+          <div class="muted">Update emergency contacts · Kyan's school</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- DETERMINISM NOTICE -->
+<!-- ============================================================ -->
+<section class="section">
+  <div class="shell">
+    <div class="det-banner" data-component="determinism-banner">
+      <div>
+        <span class="eyebrow">Built to be read by machines, too.</span>
+        <h3>Every action, event, and component is machine-addressable.</h3>
+        <p class="lede mt-3" style="color: var(--sage-soft); opacity: 0.85;">
+          Schema.org JSON-LD describes the app. Every button carries
+          a <code style="font-family: var(--font-mono); background: rgba(245,241,232,0.1); padding: 2px 6px; border-radius: 3px;">data-action</code>.
+          Every mediator event is a typed <code style="font-family: var(--font-mono); background: rgba(245,241,232,0.1); padding: 2px 6px; border-radius: 3px;">data-mediator-event</code>.
+          AI agents can drive the app without scraping.
+        </p>
+      </div>
+      <div>
+        <pre>{
+  "component": "thread",
+  "id": "kyan-pickup",
+  "status": "resolved",
+  "mediator": "ai",
+  "events": [
+    { "type": "intervention", "reason": "tone-drift" },
+    { "type": "intervention", "reason": "new-information" },
+    { "type": "resolution",   "outcome": "saturday-4pm" }
+  ],
+  "summary_url": "/api/threads/kyan-pickup/summary"
+}</pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- FOOTER -->
+<!-- ============================================================ -->
+<footer class="footer">
+  <div class="shell">
+    <div class="footer-grid">
+      <div>
+        <div class="brand">
+          <span class="brand-mark">N</span>
+          New Start
+        </div>
+        <p>A neutral third party in every co-parenting conversation. AI by default, human mediator on request.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <a href="#how">How it works</a>
+        <a href="#mediation">Mediation</a>
+        <a href="#calendar">Calendar</a>
+        <a href="#summaries">AI summaries</a>
+        <a href="#healing">Healing</a>
+      </div>
+      <div>
+        <h4>For professionals</h4>
+        <a href="#">Lawyers</a>
+        <a href="#">Mediators</a>
+        <a href="#">Court-ready exports</a>
+        <a href="#">Schools (newsletter sync)</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">Privacy</a>
+        <a href="#">Security</a>
+        <a href="#">Press</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>New Start Pty Ltd · ABN 00 000 000 000</span>
+      <span>v0.1 · Built for human dignity · Melbourne, AU</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
